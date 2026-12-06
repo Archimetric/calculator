@@ -27,5 +27,5 @@ index.html 파일을 더블클릭하거나 브라우저에 드래그&드롭하�
 아래 URL에서 바로 사용할 수 있습니다:
 
 ```
-https://junsu0505-art.github.io/calculator/
+https://archimetric.github.io/calculator/
 ```
